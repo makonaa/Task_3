@@ -1,0 +1,7 @@
+BASE_URL = 'https://qa-stellarburgers.education-services.ru/'
+LOGIN_URL = BASE_URL + 'login'
+FORGOT_PASSWORD_URL = BASE_URL + 'forgot-password'
+RESET_PASSWORD_URL = BASE_URL + 'reset-password'
+ACCOUNT_PROFILE_URL = BASE_URL + 'account/profile'
+ORDER_HISTORY_URL = BASE_URL + 'account/order-history'
+ORDER_FEED_URL = BASE_URL + 'feed'
